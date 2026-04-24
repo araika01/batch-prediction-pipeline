@@ -1,0 +1,8 @@
+artifact_location: file:///C:/Users/Админ/Desktop/ML/SIS3/ml-fastapi-docker/mlruns/871276052627061758
+creation_time: 1777055927246
+experiment_id: '871276052627061758'
+last_update_time: 1777055927246
+lifecycle_stage: active
+name: Breast Cancer Classification
+trace_location: null
+workspace: default

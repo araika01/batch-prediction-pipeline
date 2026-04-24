@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Админ/Desktop/ML/SIS3/ml-fastapi-docker/mlruns/871276052627061758/models/m-bf4c91edcba3409a806b1435eeab83b4/artifacts
+creation_timestamp: 1777055928727
+experiment_id: '871276052627061758'
+last_updated_timestamp: 1777055940475
+model_id: m-bf4c91edcba3409a806b1435eeab83b4
+model_type: null
+name: model
+source_run_id: ae0da61f46f3438fa531867505263897
+status: 2
+status_message: null

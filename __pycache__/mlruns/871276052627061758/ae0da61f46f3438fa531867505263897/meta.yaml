@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Админ/Desktop/ML/SIS3/ml-fastapi-docker/mlruns/871276052627061758/ae0da61f46f3438fa531867505263897/artifacts
+end_time: 1777055940651
+entry_point_name: ''
+experiment_id: '871276052627061758'
+lifecycle_stage: active
+run_id: ae0da61f46f3438fa531867505263897
+run_name: RandomForest_Baseline
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777055928303
+status: 3
+tags: []
+user_id: Админ
