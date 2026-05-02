@@ -3,6 +3,6 @@ creation_timestamp: 1777055940548
 deployment_job_id: null
 deployment_job_state: null
 description: null
-last_updated_timestamp: 1777055940556
+last_updated_timestamp: 1777740329157
 name: breast_cancer_classifier
 workspace: default

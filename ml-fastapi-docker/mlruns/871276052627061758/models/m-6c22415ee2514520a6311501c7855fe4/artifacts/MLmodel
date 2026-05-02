@@ -1,0 +1,23 @@
+artifact_path: "file:///C:/Users/\u0410\u0434\u043C\u0438\u043D/Desktop/ML/SIS3/ml-fastapi-docker/mlruns/871276052627061758/models/m-6c22415ee2514520a6311501c7855fe4/artifacts"
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.1
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-6c22415ee2514520a6311501c7855fe4
+model_size_bytes: 317188
+model_uuid: m-6c22415ee2514520a6311501c7855fe4
+prompts: null
+run_id: 1625b6864ca24fb59a22e93787845945
+utc_time_created: '2026-05-02 10:57:50.744253'

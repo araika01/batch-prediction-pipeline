@@ -1,0 +1,16 @@
+creation_timestamp: 1777720114785
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1777720114785
+model_id: m-cd855dac59ff4db19df19a7bd0733356
+name: breast_cancer_classifier
+run_id: af1d6608bbf34d2d9333ebb08374b116
+run_link: null
+source: models:/m-cd855dac59ff4db19df19a7bd0733356
+status: READY
+status_message: null
+storage_location: file:///C:/Users/Админ/Desktop/ML/SIS3/ml-fastapi-docker/mlruns/871276052627061758/models/m-cd855dac59ff4db19df19a7bd0733356/artifacts
+user_id: null
+version: 5
+workspace: default

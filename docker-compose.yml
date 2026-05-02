@@ -1,0 +1,37 @@
+services:
+  fastapi:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./model.joblib:/app/model.joblib:ro
+      - ./predictions.db:/app/predictions.db
+    command: uvicorn main:app --host 0.0.0.0 --port 8000
+    restart: unless-stopped
+
+  batch-predictor:
+    build: .
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./model.joblib:/app/model.joblib:ro
+      - ./predictions.db:/app/predictions.db
+    command: python batch_predictor.py
+    depends_on:
+      - fastapi
+    restart: unless-stopped
+
+  streamlit:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./app.py:/app/app.py:ro
+    command: streamlit run app.py --server.port=8501 --server.address=0.0.0.0
+    depends_on:
+      - fastapi
+    restart: unless-stopped

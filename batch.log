@@ -1,0 +1,6 @@
+2026-05-02 21:52:01,524 - INFO - DB initialized successfully!
+2026-05-02 21:54:18,595 - INFO - DB initialized
+2026-05-02 21:54:18,692 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-05-02 21:54:18,698 - INFO - Added job "BatchPredictor.run" to job store "default"
+2026-05-02 21:54:18,698 - INFO - Scheduler started
+2026-05-02 21:54:18,702 - INFO - Started. Running every 5 min
